@@ -12,6 +12,8 @@
         </a>
     </section>
 
+    <x-category-list :categories="$categories" />
+
     <section class="mt-14">
     <h2 class="font-display text-3xl font-semibold">Fresh from the kitchen</h2>
 

@@ -1,5 +1,5 @@
-<x-layout title="All recipes">
-    <h1 class="font-display text-4xl font-bold">All recipes</h1>
+<x-layout :title="$title ?? 'All recipes'">
+    <h1 class="font-display text-4xl font-bold">{{ $title ?? 'All recipes' }}</h1>
 
     <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         @forelse ($recipes as $recipe)
